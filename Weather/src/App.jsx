@@ -1,10 +1,13 @@
 import React from 'react'
-
+import { Weather } from './Components/Weather'
+import './App.css'
+import './Components/Weather.css'
+   
 
 function App() {
   return (
     <div className='app'>
-       hello world
+       <Weather />
     </div>
   )
 }
